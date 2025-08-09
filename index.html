@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Application</title>
+    <!-- Bootstrap Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card-user">
+        <img class="avatar" src="avatar-svgrepo-com.svg" alt="" />
+        <p>Rizky Kurnia Hidayat (Manager)</p>
+        <p>2025-08-14</p>
+      </div>
+    </div>
+
+    <div class="todo-card">
+      <h2>Todo List App</h2>
+      <form action="" class="todo-form" id="todo-form">
+        <div class="form-input">
+          <input
+            type="text"
+            name=""
+            id="task"
+            class="input-field"
+            placeholder="Create a new task"
+            required
+          />
+        </div>
+        <div class="form-input">
+          <input
+            type="date"
+            value="Add Task"
+            id="when"
+            class="input-field"
+            required
+          />
+        </div>
+        <div class="form-input">
+            <label class="input-field" for="">Tingkat Kesulitan</label>
+            <select name="priority" id="kesulitan">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+        </div>
+        <div class="tombol">
+          <button class="simpan" type="submit" id="simpan" title="simpan-todo">
+            Save it
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card-search">
+      <div class="form-input">
+        <input
+          type="text"
+          id="search-task"
+          class="input-field"
+          placeholder="Cari todo..."
+        />
+        <button type="button" class="search-btn" id="search-btn">
+          <i class="bi bi-search" title="cari-todo"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="card-pending">
+      <h3>Belum dikerjakan</h3>
+      <ul id="todo-pending">
+        <!-- <li class="todo-list">
+          <div>
+            <span>Anything</span>
+            <p>12-12-2022</p>
+          </div>
+          <i class="bi bi-check-circle-fill" title="selesai"></i>
+        </li> -->
+      </ul>
+    </div>
+
+    <div class="card-done">
+      <h3>Sudah dikerjakan</h3>
+      <ul id="todo-done">
+        <!-- <li class="todo-list">
+          <div>
+            <span>Anything</span>
+            <p>12-12-2022</p>
+          </div>
+          <i class="bi bi-trash3-fill" title="hapus"></i>
+        </li> -->
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
